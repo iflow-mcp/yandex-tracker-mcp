@@ -1,5 +1,5 @@
 [project]
-name = "yandex-tracker-mcp"
+name = "iflow-mcp_yandex-tracker-mcp"
 version = "0.4.9"
 description = "Yandex Tracker MCP Server"
 readme = "README.md"
